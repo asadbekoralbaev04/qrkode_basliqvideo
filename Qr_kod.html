@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>2 ta QR Kod</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f0f0f0;
+text-align:center;
+margin-top:80px;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:40px;
+}
+
+.box{
+background:white;
+padding:20px;
+box-shadow:0px 0px 10px gray;
+border-radius:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>QR Kodlar</h2>
+
+<div class="container">
+
+<div class="box">
+<div id="qr1"></div>
+<p>2022-yil 16-noyabr soat <br>15:00 Katta zal disk1</p>
+</div>
+
+<div class="box">
+<div id="qr2"></div>
+<p>2022-yil 16-noyabr soat <br>15:00 Katta zal disk2</p>
+</div>
+
+<div class="box">
+<div id="qr3"></div>
+<p>АССАЛАМ КК СТАН <br>19-11-25</p>
+</div>
+
+<div class="box">
+<div id="qr4"></div>
+<p>АССАЛАМ КК СТАН <br>25 09 25</p>
+</div>
+
+</div>
+
+<script>
+
+new QRCode(document.getElementById("qr1"), {
+text: "https://youtu.be/ZqyU3D8mbCA",
+width:200,
+height:200
+});
+
+new QRCode(document.getElementById("qr2"), {
+text: "https://www.youtube.com/watch?v=M9XBK1-Svic",
+width:200,
+height:200
+});
+
+new QRCode(document.getElementById("qr3"), {
+text: "https://youtu.be/_V522jkj0jA?si=2SwN6U6Fyd86dDJL",
+width:200,
+height:200
+});
+
+new QRCode(document.getElementById("qr4"), {
+text: "https://youtu.be/5bjwYbCAoIc?si=lf2xnko-iCxpVt-h",
+width:200,
+height:200
+});
+
+</script>
+
+</body>
+</html>
